@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Board
+comment1.params=r\ c
+comment1.target=Board(int,\ int)
+comment2.params=
+comment2.target=int\ getRows()
+comment3.params=newRows
+comment3.target=void\ setRows(int)
+comment4.params=
+comment4.target=int\ getColumns()
+comment5.params=newColumns
+comment5.target=void\ setColumns(int)
+comment6.params=r\ c\ p
+comment6.target=void\ placePiece(int,\ int,\ Piece)
+comment7.params=r\ c
+comment7.target=Piece\ getPiece(int,\ int)
+comment8.params=r\ c
+comment8.target=boolean\ spotInGrid(int,\ int)
+comment9.params=moveData
+comment9.target=void\ movePiece(int[])
+numComments=10

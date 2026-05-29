@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=FirstMovePlayablePiece
+comment1.params=colorChoice\ king
+comment1.target=FirstMovePlayablePiece(java.lang.String,\ boolean)
+comment2.params=changeHasMoved
+comment2.target=void\ setHasMoved(boolean)
+comment3.params=
+comment3.target=boolean\ getHasMoved()
+comment4.params=checkBoard\ r\ c
+comment4.target=getValidFirstMoves(Board,\ int,\ int)
+numComments=5

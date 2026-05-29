@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=PlayablePiece
+comment1.params=colorChoice\ king
+comment1.target=PlayablePiece(java.lang.String,\ boolean)
+numComments=2

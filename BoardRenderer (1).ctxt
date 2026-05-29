@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=BoardRenderer
+comment1.params=theBoard
+comment1.target=void\ render(Board)
+numComments=2

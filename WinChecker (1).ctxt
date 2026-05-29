@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=WinChecker
+comment1.params=checkBoard
+comment1.target=java.lang.String\ winCheck(Board)
+numComments=2

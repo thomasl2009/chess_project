@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Queen
+comment1.params=cChoice
+comment1.target=Queen(java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ toString()
+comment3.params=checkBoard\ r\ c
+comment3.target=getValidMoves(Board,\ int,\ int)
+comment4.params=checkBoard\ r\ c
+comment4.target=getValidCaptureMoves(Board,\ int,\ int)
+numComments=5
