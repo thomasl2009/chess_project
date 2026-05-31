@@ -94,10 +94,20 @@ public class Board
                 board.get(desiredRow).set(desiredColumn+1, rookPiece);
             }
         }
-        //else
+        else if (currentPiece instanceof Hunter && board.get(desiredRow).get(desiredColumn) instanceof PlayablePiece && !(board.get(desiredRow).get(desiredColumn).getColor().equals(currentPiece.getColor()))) //checks if the hunter is capturing.
+        {
+            board.get(desiredRow).set(desiredColumn, new NullPiece()); //simply removes other piece
+            ((Hunter)currentPiece).decreaseAmmo();
+            ((Hunter)currentPiece).restartCooldown();
+        }
+        else
         {
             board.get(currentRow).set(currentColumn, new NullPiece());
             board.get(desiredRow).set(desiredColumn, currentPiece);
+            if (currentPiece instanceof Hunter)
+            {
+                ((Hunter)currentPiece).decreaseCooldown(); //the hunter needs to move multiple times for him to be able to shoot
+            }
         }
         if (board.get(desiredRow).get(desiredColumn) instanceof FirstMovePlayablePiece)
         {

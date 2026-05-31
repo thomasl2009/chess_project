@@ -9,7 +9,7 @@ public class Checker extends PlayablePiece
     
     public String toString()
     {
-        return getColor().substring(0,1) + "N";
+        return getColor().substring(0,1) + "C";
     }
     
     public ArrayList<int[]> getValidMoves(Board checkBoard, int r, int c)
@@ -18,12 +18,12 @@ public class Checker extends PlayablePiece
         if (getColor().equals("White"))
         {
             int[] leftSpot = {r-1,c-1};
-            if (checkBoard.spotInGrid(r-1, c-1))
+            if (checkBoard.spotInGrid(r-1, c-1) && checkBoard.getPiece(r-1,c-1) instanceof NullPiece)
             {
                 validMoves.add(leftSpot);
             }
             int[] rightSpot = {r-1,c+1};
-            if (checkBoard.spotInGrid(r-1, c+1))
+            if (checkBoard.spotInGrid(r-1, c+1) && checkBoard.getPiece(r-1,c+1) instanceof NullPiece)
             {
                 validMoves.add(rightSpot);
             }
@@ -31,12 +31,12 @@ public class Checker extends PlayablePiece
         else if (getColor().equals("Black"))
         {
             int[] leftSpot = {r+1,c-1};
-            if (checkBoard.spotInGrid(r-1, c-1))
+            if (checkBoard.spotInGrid(r+1, c-1) && checkBoard.getPiece(r+1,c-1) instanceof NullPiece)
             {
                 validMoves.add(leftSpot);
             }
             int[] rightSpot = {r+1,c+1};
-            if (checkBoard.spotInGrid(r-1, c+1))
+            if (checkBoard.spotInGrid(r+1, c+1) && checkBoard.getPiece(r+1,c+1) instanceof NullPiece)
             {
                 validMoves.add(rightSpot);
             }
@@ -44,9 +44,9 @@ public class Checker extends PlayablePiece
         return validMoves;
     }
     
-    public ArrayList<int[]> getValidCaptureMoves(Board checkBoard, int r, int c)
+    public ArrayList<int[]> getValidCaptureMoves(Board checkBoard, int r, int c) //The can only capture a piece by jumping over another.
     {
-        ArrayList<int[]> validMoves = getValidMoves(checkBoard, r, c);
+        ArrayList<int[]> validMoves = new ArrayList<int[]>();
         
         if (getColor().equals("White"))
         {

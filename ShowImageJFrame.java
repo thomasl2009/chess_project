@@ -226,6 +226,50 @@ public class ShowImageJFrame extends JFrame implements MouseListener
                                     }
                                 }
                             }
+                            if (board.getPiece(r,c) instanceof Bird) {
+                                if (board.getPiece(r,c).getColor().equals("Black"))
+                                {
+                                    ImageIcon imageIcon =new ImageIcon("assets/black_bird.png");
+                                    Image image = imageIcon.getImage();
+                                    
+                                    if (image  != null)
+                                    {
+                                        g.drawImage(image, c*100, r*100, 100, 100,this);
+                                    }
+                                }
+                                else
+                                {
+                                    ImageIcon imageIcon =new ImageIcon("assets/white_bird.png");
+                                    Image image = imageIcon.getImage();
+                                    
+                                    if (image  != null)
+                                    {
+                                        g.drawImage(image, c*100, r*100, 100, 100,this);
+                                    }
+                                }
+                            }
+                            if (board.getPiece(r,c) instanceof Hunter) {
+                                if (board.getPiece(r,c).getColor().equals("Black"))
+                                {
+                                    ImageIcon imageIcon =new ImageIcon("assets/black_hunter.png");
+                                    Image image = imageIcon.getImage();
+                                    
+                                    if (image  != null)
+                                    {
+                                        g.drawImage(image, c*100, r*100, 100, 100,this);
+                                    }
+                                }
+                                else
+                                {
+                                    ImageIcon imageIcon =new ImageIcon("assets/white_hunter.png");
+                                    Image image = imageIcon.getImage();
+                                    
+                                    if (image  != null)
+                                    {
+                                        g.drawImage(image, c*100, r*100, 100, 100,this);
+                                    }
+                                }
+                            }
                             if (board.getPiece(r,c) instanceof Wall) {
                                 ImageIcon imageIcon =new ImageIcon("assets/wall.png");
                                 Image image = imageIcon.getImage();

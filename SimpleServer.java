@@ -98,6 +98,10 @@ public class SimpleServer
                 System.out.println("Line now 2 "+ line2);
                 out1.writeUTF("winner1");
                 out2.writeUTF("winner1");
+            
+                close(); //This makes it so you don't have to reboot the server to play again
+                server=new ServerSocket(PORT);
+                initializeConnections();
             }
             
             line2 = in2.readUTF();//black move
@@ -112,6 +116,10 @@ public class SimpleServer
                 System.out.println("Line now 1 "+ line1);
                 out1.writeUTF("winner2");
                 out2.writeUTF("winner2");
+
+                close();
+                server=new ServerSocket(PORT);
+                initializeConnections();
             }
        }
     }

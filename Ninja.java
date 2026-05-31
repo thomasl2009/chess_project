@@ -202,7 +202,7 @@ public class Ninja extends PlayablePiece
     
     public ArrayList<int[]> getValidCaptureMoves(Board checkBoard, int r, int c)
     {
-        ArrayList<int[]> validMoves = getValidMoves(checkBoard, r, c);
+        ArrayList<int[]> validMoves = getValidMoves(checkBoard, r, c);//can capture both arounh him and also by his teleporting move.
         
         for (int y = 0; y < 3; y++)
         {

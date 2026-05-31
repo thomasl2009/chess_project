@@ -281,13 +281,25 @@ public class GameClient
         startingBoard.placePiece(7, 3, new Queen("White"));//Creating Queens
         startingBoard.placePiece(0, 3, new Queen("Black"));
         startingBoard.placePiece(4, 2, new Wall());
-        startingBoard.placePiece(3, 7, new Wall());
-        startingBoard.placePiece(3, 4, new Wall());
+        startingBoard.placePiece(4, 1, new Checker("White"));
+        startingBoard.placePiece(3, 5, new Wall());
+        startingBoard.placePiece(3, 6, new Checker("Black"));
         startingBoard.placePiece(6, 2, new Ninja("White"));
-        startingBoard.placePiece(1, 7, new Ninja("Black"));
-        startingBoard.placePiece(3, 5, new Ninja("Black"));
-        startingBoard.placePiece(4, 5, new Checker("Black"));
-        startingBoard.placePiece(3, 5, new Checker("White"));
+        startingBoard.placePiece(1, 5, new Ninja("Black"));
+        startingBoard.placePiece(5, 7, new Ninja("White"));
+        startingBoard.placePiece(2, 0, new Ninja("Black"));
+        startingBoard.placePiece(6, 5, new Checker("White"));//replacing some pawns
+        startingBoard.placePiece(1, 2, new Checker("Black"));
+        startingBoard.placePiece(6, 0, new NullPiece());//replacing corner pawns so ninja cannot instantly capture rook
+        startingBoard.placePiece(1, 7, new NullPiece());
+        startingBoard.placePiece(5, 0, new Pawn("White"));
+        startingBoard.placePiece(2, 7, new Pawn("Black"));
+        startingBoard.placePiece(6, 7, new NullPiece());
+        startingBoard.placePiece(1, 0, new NullPiece());
+        startingBoard.placePiece(0, 0, new Bird("Black"));
+        startingBoard.placePiece(7, 7, new Bird("White"));
+        startingBoard.placePiece(7, 5, new Hunter("White"));
+        startingBoard.placePiece(0, 2, new Hunter("Black"));
 
         return startingBoard;
     }
@@ -308,7 +320,6 @@ public class GameClient
         return false;
     }
 }
-
 
 
 

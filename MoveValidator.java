@@ -41,6 +41,28 @@ public class MoveValidator
                     }
                 }
             }
+            if (chosenPiece instanceof Bird)
+            {
+                for ( int[] spot : chosenPiece.getValidMoves(checkBoard, moveInfo[0], moveInfo[1]) ) //Loops through each valid non-capturing move of this piece
+                {
+                    Piece otherPiece = checkBoard.getPiece(spot[0],spot[1]);
+                    if ( spot[0] == moveInfo[2] && spot[1] == moveInfo[3] )
+                    {
+                        System.out.println("Move possible for piece");
+                        String pieceColor = chosenPiece.getColor();
+                        if ( otherPiece instanceof NullPiece || otherPiece instanceof Wall)
+                        {
+                            System.out.println("Valid move into empty space");
+                            return true;
+                        }
+                        else
+                        {
+                            System.out.println("There is a piece there, you cannot move like that");
+                            return false; //This is why non-capturing moves must be checked second. Just in case a piece where moving is singular (capturing and move are the same), we can't block their movement with this return.
+                        }
+                    }
+                }
+            }
             for ( int[] spot : chosenPiece.getValidMoves(checkBoard, moveInfo[0], moveInfo[1]) ) //Loops through each valid non-capturing move of this piece
             {
                 Piece otherPiece = checkBoard.getPiece(spot[0],spot[1]);
